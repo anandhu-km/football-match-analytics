@@ -102,6 +102,16 @@ The Streamlit dashboard allows users to:
 - View probabilities for all three outcomes.
 - Compare historical team statistics.
 
+### Dashboard Screenshots
+
+**1. Dashboard Home Page**
+
+![Dashboard Home](screenshots/dashboard_home.png)
+
+**2. Match Prediction Result**
+
+![Match Prediction](screenshots/prediction.png)
+
 ## Project Structure
 
 ```text
