@@ -63,6 +63,8 @@ The project includes 15 analyses covering:
 
 ![Home vs Away Wins](reports/charts/home_vs_away_wins.png)
 
+
+
 ## Machine Learning Models
 
 Two classification algorithms were trained:
@@ -135,7 +137,7 @@ football-match-analytics/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/anandhu-km/football-match-analytics.git
 cd football-match-analytics
 ```
 
